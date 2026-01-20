@@ -1,0 +1,9 @@
+{
+  "errors": {
+    "in_progress": "A sign-in process is already in progress.",
+    "play_services": "Google Play Services is not available or outdated.",
+    "anon_disabled": "Guest access is temporarily disabled.",
+    "network": "No internet connection. Please check your network.",
+    "unknown": "An unexpected error occurred during sign-in."
+  }
+}

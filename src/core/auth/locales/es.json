@@ -1,0 +1,9 @@
+{
+  "errors": {
+    "in_progress": "Ya hay un proceso de inicio de sesión en curso.",
+    "play_services": "Google Play Services no está disponible o está desactualizado.",
+    "anon_disabled": "El acceso como invitado está temporalmente deshabilitado.",
+    "network": "Sin conexión a internet. Revisa tu red.",
+    "unknown": "Ocurrió un error inesperado al iniciar sesión."
+  }
+}
